@@ -1,0 +1,6 @@
+[submodule "gerenciamento-estoque"]
+	path = gerenciamento-estoque
+	url = https://github.com/LuanBasani/gerenciamento-estoque.git
+[submodule "gamestore"]
+	path = gamestore
+	url = https://github.com/LuanBasani/gamestore.git
